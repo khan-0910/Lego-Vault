@@ -6,4 +6,4 @@
 :HL["/Lego-Vault/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"value","h":96,"c":"$Q2"}]]
-0:{"b":"OoKnRQPmJ42tLJP3m3Jfz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"DQuj7S5f8psy3Tw72r4MQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
